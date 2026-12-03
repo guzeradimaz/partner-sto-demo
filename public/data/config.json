@@ -1,0 +1,57 @@
+{
+  "_comment": "Единственный источник данных СТО Partner для бота, API, виджета и эмулятора. Цены, длительности, посты и часы - ПРИМЕРНЫЕ (демо), заменить на реальные. После правки: cd bot && python -m partner_bot.sync_config (копирует в public/data/config.json).",
+  "business": {
+    "name": "Partner",
+    "full_name": "СТО «Partner»",
+    "city": "Минск",
+    "address": "ул. Академика Купревича 12/1",
+    "district": "Уручье",
+    "phone": "+375 29 575-05-90",
+    "phone_raw": "+375295750590",
+    "hours_text": "Часы работы уточняются, работаем и вечером",
+    "rating": {"google": 4.2, "count": 84},
+    "maps": {
+      "google": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%A2%D0%9E+Partner+%D0%9A%D1%83%D0%BF%D1%80%D0%B5%D0%B2%D0%B8%D1%87%D0%B0+12%2F1+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA",
+      "yandex": "https://yandex.by/maps/?text=%D0%A1%D0%A2%D0%9E+Partner+%D0%9A%D1%83%D0%BF%D1%80%D0%B5%D0%B2%D0%B8%D1%87%D0%B0+12%2F1+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA"
+    }
+  },
+  "timezone": "Europe/Minsk",
+  "currency": "BYN",
+  "price_note": "Цены и время работ примерные (демо). Точная цена - после осмотра.",
+  "booking_days": 7,
+  "slot_step_min": 30,
+  "min_lead_min": 60,
+  "early_notice_min": 15,
+  "late_options_min": [15],
+  "reminders_min": [1440, 60],
+  "services": [
+    {"id": "diag", "name": "Компьютерная диагностика", "short": "Диагностика", "duration": 60, "price_from": 40, "price_to": 70},
+    {"id": "chassis", "name": "Ходовая: диагностика и ремонт", "short": "Ходовая", "duration": 90, "price_from": 50, "price_to": 200},
+    {"id": "to", "name": "ТО: масло и фильтры", "short": "ТО", "duration": 60, "price_from": 60, "price_to": 120},
+    {"id": "body", "name": "Кузовной ремонт: осмотр", "short": "Кузовной", "duration": 30, "price_from": null, "price_to": null, "photo": true}
+  ],
+  "posts": [
+    {"id": "p1", "name": "Пост 1", "services": ["diag", "chassis", "to"], "open": "09:00", "close": "21:00", "days_off": []},
+    {"id": "p2", "name": "Пост 2", "services": ["diag", "chassis", "to"], "open": "09:00", "close": "21:00", "days_off": []},
+    {"id": "p3", "name": "Пост 3 (кузов)", "services": ["body", "to"], "open": "09:00", "close": "21:00", "days_off": [6]}
+  ],
+  "hours_placeholder": true,
+  "statuses": [
+    {"id": "accepted", "title": "Принята", "emoji": "🚗", "text": "Машину приняли, скоро начнём диагностику."},
+    {"id": "diag", "title": "Диагностика", "emoji": "🔍", "text": "Мастер смотрит машину."},
+    {"id": "approval", "title": "Согласование работ", "emoji": "📝", "text": "Нужно ваше согласие на работы."},
+    {"id": "parts", "title": "Ждём запчасти", "emoji": "📦", "text": "Ждём запчасти, напишем, как приедут."},
+    {"id": "ready", "title": "Готова", "emoji": "✅", "text": "Машина готова, можно забирать."}
+  ],
+  "demo_works": [
+    {"name": "Замена передних тормозных колодок", "price": 95},
+    {"name": "Замена стоек стабилизатора, 2 шт", "price": 70}
+  ],
+  "review_ai": {"model": "claude-sonnet-5", "max_tokens": 1500},
+  "reviews": {
+    "google": "https://www.google.com/maps/search/?api=1&query=%D0%A1%D0%A2%D0%9E+Partner+%D0%9A%D1%83%D0%BF%D1%80%D0%B5%D0%B2%D0%B8%D1%87%D0%B0+12%2F1+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA"
+  },
+  "demo": {
+    "real_review": "договорились на 19:00 — прождали час, толпа у сервиса, балаган — уехали"
+  }
+}

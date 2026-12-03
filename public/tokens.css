@@ -1,0 +1,32 @@
+/* Partner STO design tokens: one palette for the proposal, site, widget, bot and insta emulators.
+   Workshop look: graphite background, single signal-orange accent, condensed industrial headings. */
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap");
+
+:root{
+  --bg:#111214;          /* page: graphite */
+  --surface:#18191C;     /* cards */
+  --surface2:#202226;    /* raised / inputs */
+  --line:#2B2E33;        /* hairlines */
+  --text:#F1F0EC;
+  --text2:#B5B6B9;
+  --muted:#7F8288;
+  --accent:#FF5A1F;      /* the single accent: signal orange */
+  --accent-ink:#140803;  /* text on accent */
+  --accent-soft:rgba(255,90,31,.12);
+  --accent-line:rgba(255,90,31,.42);
+  --ok:#53C27E;
+  --danger:#E5484D;
+  --r:12px;
+  --pad:16px;            /* side gutter on phones */
+  --btn-h:52px;          /* fixed button height */
+  --font-head:"Oswald","Arial Narrow",system-ui,sans-serif;
+  --font:"Golos Text",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+
+/* Buttons: fixed height, full width by default, no glow shadows. */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:var(--btn-h);
+  border:0;border-radius:10px;background:var(--accent);color:var(--accent-ink);
+  font:600 15px/1 var(--font);letter-spacing:.01em;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn:disabled{background:#35373B;color:#85878C;cursor:default}

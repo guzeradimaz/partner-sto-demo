@@ -1,0 +1,16 @@
+services:
+  partner-bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DB_PATH: /app/state/partner.db
+      HTTP_HOST: 0.0.0.0
+      HTTP_PORT: 8814
+    volumes:
+      - ./config.json:/app/config.json:ro   # тот же файл, что копируется в public/data/
+      - partner-state:/app/state
+    ports:
+      - "127.0.0.1:8814:8814"   # наружу не светим; nginx: /demo/partner-sto/api/ -> 127.0.0.1:8814/api/
+volumes:
+  partner-state:

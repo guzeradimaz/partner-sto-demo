@@ -1,0 +1,7 @@
+Photos from Wikimedia Commons, used under their licenses (resized/cropped):
+workshop.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Car_repair_shop.jpg
+og.jpg — CC BY-SA 4.0 (derived from workshop.jpg) — https://commons.wikimedia.org/wiki/File:Car_repair_shop.jpg
+diag.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Man_holding_Obd2_jack_for_car_software_diagnostic.jpg
+chassis.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Car_mechanic_worker_repairing_suspension_of_lifted_automobile_at_auto_repair_garage_shop.jpg
+lift.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Car_repair_in_an_auto_shop_with_tools_and_equipment_present_on_the_floor_and_a_partially_disassembled_vehicle_on_a_lift.jpg
+body.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Peugeot_205_cabrio_with_open_hood_in_auto_repair_shop.jpg
